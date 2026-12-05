@@ -1,0 +1,16 @@
+[Desktop Entry]
+Type=Application
+Name=rustudio
+GenericName=Rokori Studio
+Comment=Edit and play Rokori places natively
+Exec=rustudio %f
+Icon=rustudio
+Terminal=false
+Categories=Development;IDE;
+Keywords=rokori;studio;luau;rbxl;rbxm;
+StartupWMClass=rustudio
+Actions=demo;
+
+[Desktop Action demo]
+Name=Open demo scene
+Exec=rustudio --demo
